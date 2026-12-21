@@ -1,0 +1,8 @@
+=== PHASE B: batch mode over indices i*1180 (i=0..499), 20 workers ===
+500
+BATCH total_ways=0 total_candidates=336786
+=== PHASE A: one-at-a-time (partB_batch <file> 14 130 8) over grids500 ===
+SINGLE grids=500 total_ways=0 total_candidates=336786
+=== COMPARISON ===
+batch_ways=0 batch_cands=336786	single_ways=0 single_cands=336786
+TEST5_DONE

@@ -1,0 +1,91 @@
+=== test_A rows=14 target=129 MIN=7 ===
+[progress] nodes=16777216 ways=0 elapsed=9s
+[progress] nodes=33554432 ways=0 elapsed=18s
+[progress] nodes=50331648 ways=0 elapsed=27s
+[progress] nodes=67108864 ways=0 elapsed=36s
+[progress] nodes=83886080 ways=0 elapsed=45s
+[progress] nodes=100663296 ways=0 elapsed=54s
+[progress] nodes=117440512 ways=0 elapsed=64s
+[progress] nodes=134217728 ways=0 elapsed=74s
+[progress] nodes=150994944 ways=1 elapsed=85s
+[progress] nodes=167772160 ways=1 elapsed=94s
+[progress] nodes=184549376 ways=1 elapsed=105s
+[progress] nodes=201326592 ways=1 elapsed=114s
+[progress] nodes=218103808 ways=1 elapsed=124s
+[progress] nodes=234881024 ways=1 elapsed=133s
+[progress] nodes=251658240 ways=1 elapsed=142s
+[progress] nodes=268435456 ways=1 elapsed=151s
+[progress] nodes=285212672 ways=1 elapsed=161s
+[progress] nodes=301989888 ways=1 elapsed=171s
+[progress] nodes=318767104 ways=2 elapsed=181s
+[progress] nodes=335544320 ways=2 elapsed=190s
+[progress] nodes=352321536 ways=2 elapsed=200s
+[progress] nodes=369098752 ways=3 elapsed=209s
+[progress] nodes=385875968 ways=3 elapsed=218s
+[progress] nodes=402653184 ways=3 elapsed=228s
+[progress] nodes=419430400 ways=3 elapsed=238s
+[progress] nodes=436207616 ways=3 elapsed=246s
+[progress] nodes=452984832 ways=3 elapsed=256s
+[progress] nodes=469762048 ways=3 elapsed=266s
+[progress] nodes=486539264 ways=3 elapsed=275s
+[progress] nodes=503316480 ways=3 elapsed=285s
+[progress] nodes=520093696 ways=3 elapsed=294s
+[progress] nodes=536870912 ways=4 elapsed=303s
+[progress] nodes=553648128 ways=4 elapsed=313s
+[progress] nodes=570425344 ways=4 elapsed=321s
+[progress] nodes=587202560 ways=4 elapsed=330s
+[progress] nodes=603979776 ways=4 elapsed=340s
+[progress] nodes=620756992 ways=4 elapsed=349s
+[progress] nodes=637534208 ways=4 elapsed=359s
+[progress] nodes=654311424 ways=4 elapsed=368s
+[progress] nodes=671088640 ways=4 elapsed=377s
+[progress] nodes=687865856 ways=4 elapsed=385s
+[progress] nodes=704643072 ways=4 elapsed=395s
+[progress] nodes=721420288 ways=4 elapsed=404s
+[progress] nodes=738197504 ways=4 elapsed=413s
+[progress] nodes=754974720 ways=4 elapsed=422s
+[progress] nodes=771751936 ways=4 elapsed=431s
+[progress] nodes=788529152 ways=4 elapsed=440s
+[progress] nodes=805306368 ways=4 elapsed=449s
+[progress] nodes=822083584 ways=4 elapsed=457s
+[progress] nodes=838860800 ways=4 elapsed=466s
+[progress] nodes=855638016 ways=4 elapsed=475s
+[progress] nodes=872415232 ways=4 elapsed=483s
+[progress] nodes=889192448 ways=4 elapsed=492s
+[progress] nodes=905969664 ways=4 elapsed=501s
+[progress] nodes=922746880 ways=4 elapsed=509s
+[progress] nodes=939524096 ways=4 elapsed=517s
+[progress] nodes=956301312 ways=4 elapsed=526s
+[progress] nodes=973078528 ways=4 elapsed=535s
+[progress] nodes=989855744 ways=4 elapsed=543s
+[progress] nodes=1006632960 ways=4 elapsed=551s
+[progress] nodes=1023410176 ways=4 elapsed=557s
+[progress] nodes=1040187392 ways=4 elapsed=564s
+[progress] nodes=1056964608 ways=4 elapsed=570s
+[progress] nodes=1073741824 ways=4 elapsed=577s
+[progress] nodes=1090519040 ways=4 elapsed=584s
+[progress] nodes=1107296256 ways=4 elapsed=591s
+[progress] nodes=1124073472 ways=4 elapsed=597s
+[progress] nodes=1140850688 ways=4 elapsed=603s
+[progress] nodes=1157627904 ways=4 elapsed=609s
+seed=test_A.txt rows=6 total_rows=14 target=129 MIN=7
+candidates=3746 ways=4 time=612.401s
+first grid (14 rows, 129 ones): 175f 36f5 3dcd 0bfc 3d39 3e6a 0cbf 1be3 1f96 25fa 2adb 2f27 32af 3976
+=== test_A rows=14 target=129 MIN=8 ===
+[progress] nodes=16777216 ways=0 elapsed=19s
+[progress] nodes=33554432 ways=1 elapsed=39s
+[progress] nodes=50331648 ways=2 elapsed=58s
+[progress] nodes=67108864 ways=3 elapsed=77s
+[progress] nodes=83886080 ways=4 elapsed=95s
+[progress] nodes=100663296 ways=4 elapsed=114s
+[progress] nodes=117440512 ways=4 elapsed=131s
+[progress] nodes=134217728 ways=4 elapsed=148s
+[progress] nodes=150994944 ways=4 elapsed=162s
+[progress] nodes=167772160 ways=4 elapsed=173s
+seed=test_A.txt rows=6 total_rows=14 target=129 MIN=8
+candidates=1660 ways=4 time=174.882s
+first grid (14 rows, 129 ones): 175f 36f5 3dcd 0bfc 3d39 3e6a 0cbf 1be3 1f96 25fa 2adb 2f27 32af 3976
+=== test_A rows=14 target=129 MIN=9 ===
+seed=test_A.txt rows=6 total_rows=14 target=129 MIN=9
+candidates=439 ways=4 time=5.474s
+first grid (14 rows, 129 ones): 175f 36f5 3dcd 0bfc 3d39 3e6a 0cbf 1be3 1f96 25fa 2adb 2f27 32af 3976

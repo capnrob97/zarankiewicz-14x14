@@ -1,0 +1,4 @@
+DRIVER start 2026-12-20T08:41:23-05:00 grid=kept_6.txt range=[0,590498] chunks=1181 todo=1181 workers=20 chunksize=500
+COVERAGE_OK indices [0,590498] each covered exactly once (590499 grids)
+TOTALS grids=590499 total_ways=0 total_candidates=407009742
+DRIVER_DONE 2026-12-20T20:48:38-05:00

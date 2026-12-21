@@ -1,0 +1,21 @@
+=== RUN A: uninterrupted ===
+DRIVER start 2026-12-20T08:36:11-05:00 grid=kept_6.txt range=[127430,127449] chunks=4 todo=4 workers=4 chunksize=5
+COVERAGE_OK indices [127430,127449] each covered exactly once (20 grids)
+TOTALS grids=20 total_ways=0 total_candidates=30432
+DRIVER_DONE 2026-12-20T08:38:08-05:00
+RUN_A totals (grids ways candidates): 20 0 30432
+
+=== RUN R1: launch, then kill partway ===
+--- chunk result files after kill ---
+-rw-rw-r-- 1 rob rob   30 Dec 20 08:38 c_127430.res
+--- leftover tmp files (must be ignorable) ---
+(none)
+
+=== RUN R2: restart (same workdir; must skip finished chunks) ===
+DRIVER start 2026-12-20T08:39:00-05:00 grid=kept_6.txt range=[127430,127449] chunks=4 todo=3 workers=4 chunksize=5
+COVERAGE_OK indices [127430,127449] each covered exactly once (20 grids)
+TOTALS grids=20 total_ways=0 total_candidates=30432
+DRIVER_DONE 2026-12-20T08:40:57-05:00
+RUN_R totals (grids ways candidates): 20 0 30432
+
+TEST7_PASS: restart totals == uninterrupted totals (20 0 30432)

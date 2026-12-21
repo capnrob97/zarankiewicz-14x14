@@ -1,0 +1,11 @@
+=== test_A rows=14 target=130 MIN=9 ===
+seed=test_A.txt rows=6 total_rows=14 target=130 MIN=9
+candidates=439 ways=0 time=0.000s
+no full grid found
+EXIT=0
+
+=== test_B rows=13 target=123 MIN=7 ===
+seed=test_B.txt rows=6 total_rows=13 target=123 MIN=7
+candidates=2349 ways=0 time=0.000s
+no full grid found
+EXIT=0

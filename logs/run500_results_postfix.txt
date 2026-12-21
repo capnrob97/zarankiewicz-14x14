@@ -1,0 +1,8 @@
+[progress] nodes=16777216 ways=0 elapsed=19s
+[progress] nodes=33554432 ways=0 elapsed=36s
+[progress] nodes=16777216 ways=0 elapsed=15s
+[progress] nodes=16777216 ways=0 elapsed=25s
+[progress] nodes=33554432 ways=0 elapsed=48s
+[progress] nodes=16777216 ways=0 elapsed=15s
+grids=500 total_ways=0 wall_time=466.0s
+slowest_grid=grids500/g108.txt slowest_partB_time=57.360s
